@@ -1,0 +1,389 @@
+/* ========================================
+   1. CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta de cores conforme especificação */
+    --background: #000000;
+    --container: #111113;
+    --surface: #242326;
+    --border: #303034;
+    --divider: #414146;
+    --text-primary: #ffffff;
+    --text-secondary: #a1a1aa;
+    --accent: #22c55e;
+    --accent-background: #12351f;
+    --danger: #fb7185;
+    --danger-background: #3d2027;
+
+    /* Dimensões */
+    --radius-container: 20px;
+    --radius-card: 14px;
+    --max-width: 768px;
+}
+
+body {
+    min-height: 100vh;
+    padding: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background: var(--background);
+    color: var(--text-primary);
+
+    font-family: Arial, Inter, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container principal */
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin-top: 11px;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background: var(--container);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-container);
+}
+
+/* ========================================
+   2. CABEÇALHO
+======================================== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.eyebrow {
+    color: var(--text-primary);
+
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.main-title {
+    margin-top: 16px;
+
+    color: var(--text-primary);
+
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* ========================================
+   3. ÁREA DE ESCRITA
+======================================== */
+
+.card_text {
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background: var(--surface);
+
+    border-radius: var(--radius-card);
+}
+
+#text_box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#text_box > p {
+    margin-bottom: 8px;
+
+    color: var(--text-primary);
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#text {
+    width: 100%;
+    min-height: 85px;
+
+    display: block;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+    resize: vertical;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+    line-height: 1.6;
+    font-family: inherit;
+}
+
+#text::placeholder {
+    color: var(--text-secondary);
+    opacity: 1;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+
+    margin: 16px 0;
+
+    background: var(--divider);
+}
+
+#limit_box {
+    padding-top: 12px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+
+    border-top: 1px solid var(--divider);
+}
+
+#limit_box > p:first-child {
+    color: var(--text-secondary);
+
+    font-size: 12px;
+}
+
+#caracteres_analyzer {
+    color: var(--text-primary);
+
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.status {
+    padding: 4px 8px;
+
+    background: var(--accent-background);
+
+    border-radius: 20px;
+
+    color: var(--accent);
+
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.status.warning {
+    background: #3a3214;
+    color: #facc15;
+}
+
+.status.danger {
+    background: var(--danger-background);
+    color: var(--danger);
+}
+
+/* ========================================
+   4. CARTÕES DE ESTATÍSTICAS
+======================================== */
+
+.cards_analyzer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+#character_counter,
+#word_counter,
+#line_counter {
+    min-height: 83px;
+
+    padding: 12px 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+    background: var(--surface);
+
+    border-radius: var(--radius-card);
+}
+
+#result_c,
+#result_p,
+#result_l {
+    color: var(--text-primary);
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+}
+
+/* ========================================
+   5. TÍTULOS DE SEÇÃO
+======================================== */
+
+.section-title {
+    margin-bottom: 12px;
+
+    color: var(--text-primary);
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* ========================================
+   6. RELATÓRIO DETALHADO
+======================================== */
+
+.detailed_report {
+    min-height: 152px;
+
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    background: var(--surface);
+
+    border-radius: var(--radius-card);
+}
+
+.detailed_report > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.detailed_report > div > p:first-child {
+    color: var(--text-secondary);
+
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.detailed_report > div > p:last-child {
+    flex-shrink: 0;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* ========================================
+   7. RODAPÉ
+======================================== */
+
+.footer {
+    margin-top: 12px;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ========================================
+   8. ESTADO DE ERRO (limite ultrapassado)
+======================================== */
+
+.over-limit {
+    color: var(--danger) !important;
+    border-color: var(--danger) !important;
+}
+
+/* ========================================
+   9. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        margin-top: 0;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .eyebrow {
+        font-size: 14px;
+    }
+
+    .main-title {
+        font-size: 18px;
+        margin-top: 12px;
+    }
+
+    .cards_analyzer {
+        gap: 6px;
+    }
+
+    #character_counter,
+    #word_counter,
+    #line_counter {
+        min-height: 76px;
+        padding: 10px 6px;
+        gap: 12px;
+    }
+
+    #result_c,
+    #result_p,
+    #result_l {
+        font-size: 14px;
+    }
+
+    #caracteres_analyzer {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 360px) {
+    .eyebrow {
+        font-size: 12px;
+    }
+
+    .main-title {
+        font-size: 16px;
+    }
+
+    .cards_analyzer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #limit_box {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
