@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analyzer 1.0</title>
+    <link rel="stylesheet" href="/content/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="eyebrow">TEXT ANALYZER</span>
+        </div>
+        <h1 class="main-title">Seu texto, analisado.</h1>
+        <div class="card_text">
+        <div id="text_box">
+            <p>Área de escrita</p>
+            <textarea id="text" placeholder="Digite ou cole seu texto aqui..."></textarea>
+            <div class="divider"></div>
+            <button id="send" type="button" style="display: none;">Enviar</button>
+        </div>
+        <div id="limit_box">
+            <p>Limite: 500 caracteres</p>
+            <p id="caracteres_analyzer">0 / 500</p>
+            <div class="status">Disponível</div>
+        </div>
+    </div>
+    <div class="cards_analyzer">
+        <div id="character_counter">
+            <p id="result_c">0 caracter(s)</p>
+        </div>
+        <div id="word_counter">
+            <p id="result_p">0 palavra(s)</p>
+        </div>
+        <div id="line_counter">
+            <p id="result_l">0 linha(s)</p>
+        </div>
+    </div>
+    <div class="detailed_report">
+        <h2 class="section-title">Relatório detalhado</h2>
+        <div id="chars_left">
+            <p>Caracteres restantes</p>
+            <p id="chars_left_value">0</p>
+        </div>
+        <div id="unique_words">
+            <p>Palavras únicas</p>
+            <p id="unique_words_value">0</p>
+        </div>
+        <div id="avg_word_length">
+            <p>Média de caracteres por palavra</p>
+            <p id="avg_word_length_value">0</p>
+        </div>
+    </div>
+    <p class="footer">Conceito visual ilustrativo da interface proposta.</p>
+    </div>
+    <script src="/content/script/script.js"></script>
+</body>
+</html>
